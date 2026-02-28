@@ -1,0 +1,1107 @@
+java:
+program 1:helloworld
+public class Main {
+	public static void main(String[] args) {
+	    for(int m = 0; m < 1000; m++){
+		System.out.println("Hello World");
+	}
+}
+
+
+program 2:Small, Large, or Equal
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num1 = sc.nextInt(); 
+        int num2 = sc.nextInt(); 
+
+        if (num1 < num2) {
+            System.out.println("a < b");
+        } else if (num1 > num2) {
+            System.out.println("a > b");
+        } else {
+            System.out.println("a == b");
+        }
+    }
+}
+   
+
+program 3:Divide the apples - 2
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt(); 
+        int m = sc.nextInt(); 
+
+        int remaining = m % n; 
+
+        System.out.println(remaining);
+    }
+}
+
+
+program 4:fever
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int Y = sc.nextInt(); 
+
+        while (Y-- > 0) {
+            int X = sc.nextInt(); 
+
+            if (X > 98) {
+                System.out.println("YES");
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+ program 5:chef Lunch Time
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        while (T-- > 0) {
+            int X = sc.nextInt(); // current time in pm
+
+            if (X >= 1 && X <= 4) {
+                System.out.println("YES");
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+program 6:K - Is it hot or cold
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        while (T-- > 0) {
+            int C = sc.nextInt(); // temperature
+
+            if (C > 20) {
+                System.out.println("HOT");
+            } else {
+                System.out.println("COLD");
+            }
+        }
+    }
+}
+program 7:M - Discount
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        while (T-- > 0) {
+            int x = sc.nextInt(); // discount percentage
+            int amountToPay = 100 - x; // calculate amount after discount
+            System.out.println(amountToPay);
+        }
+    }
+}
+PROGRAM : 8N - TV Discount
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for (int t = 0; t < T; t++) {
+            int A = sc.nextInt(); // price of first TV
+            int B = sc.nextInt(); // price of second TV
+            int C = sc.nextInt(); // discount on first TV
+            int D = sc.nextInt(); // discount on second TV
+
+            int price1 = A - C; // price after discount for first TV
+            int price2 = B - D; // price after discount for second TV
+
+            if (price1 < price2) {
+                System.out.println("First");
+            } else if (price1 > price2) {
+                System.out.println("Second");
+            } else {
+                System.out.println("Any");
+            }
+        }
+    }
+} ==============EI CODE FOR FOR LOOP WHY CAME
+program 9: Battery Low
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for(int t = 0; t < T; t++) {
+            int X = sc.nextInt(); // battery level
+
+            if(X <= 15) {
+                System.out.println("Yes"); // Battery Low
+            } else {
+                System.out.println("No"); // Battery okay
+            }
+        }
+    }
+}
+program :10Chef and Candies
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for (int t = 0; t < T; t++) {
+            int N = sc.nextInt(); // number of children
+            int X = sc.nextInt(); // candies Chef already has
+
+            int needed = N - X; // candies still required
+
+            int packets = 0;
+
+            if (needed > 0) {
+                // each packet has 4 candies, use ceiling division
+                packets = (needed + 3) / 4;
+            }
+
+            System.out.println(packets);
+        }
+    }
+}
+program:11 Minimum Pizzas
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for (int t = 0; t < T; t++) {
+            int N = sc.nextInt(); // number of friends
+            int X = sc.nextInt(); // slices per friend
+
+            int totalSlices = N * X;
+
+            // each pizza has 4 slices (ceiling division)
+            int pizzas = (totalSlices + 3) / 4;
+
+            System.out.println(pizzas);
+        }
+    }
+}
+program:12:Sugarcane Juice Business
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for (int t = 0; t < T; t++) {
+            long N = sc.nextLong(); // number of glasses sold
+
+            // Profit per glass = 15 coins
+            long profit = 15 * N;
+
+            System.out.println(profit);
+        }
+    }
+}
+PROGRAM:13:Watching Movies at 2x
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int X = sc.nextInt(); // total movie length
+        int Y = sc.nextInt(); // first Y minutes at 2x speed
+
+        int totalTime = (Y / 2) + (X - Y);
+
+        System.out.println(totalTime);
+    }
+}
+PROGRAM:14 Sum OR Difference
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int N1 = sc.nextInt();
+        int N2 = sc.nextInt();
+
+        if (N1 > N2) {
+            System.out.println(N1 - N2);
+        } else {
+            System.out.println(N1 + N2);
+        }
+    }
+}
+PROGRAM:15: Helping Chef
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // Number of test cases
+
+        for (int i = 0; i < T; i++) {
+            int N = sc.nextInt(); // Input number for each test case
+
+            if (N < 10) {
+                System.out.println("Thanks for helping Chef!");
+            } else {
+                System.out.println("-1");
+            }
+        }
+
+        sc.close();
+    }
+}
+PROGRAM:16Perimeter of rectangle
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        int perimeter = 2 * (a + b);
+
+        System.out.println(perimeter);
+
+        // sc.close(); // optional, can be removed
+    }
+}
+PROGRAM:17:Next even integer
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();  // Read the number
+        int nextEven;
+
+        if (n % 2 == 0) {
+            // n is even, next even = n + 2
+            nextEven = n + 2;
+        } else {
+            // n is odd, next even = n + 1
+            nextEven = n + 1;
+        }
+
+        System.out.println(nextEven);
+
+        sc.close();
+    }
+}
+PROGRAM :18:AH - Append three
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt(); // Read the 3-digit number
+
+        // Convert number to string
+        String str = Integer.toString(n);
+
+        // Append '3' to left and right
+        String result = "3" + str + "3";
+
+        // Print the final result
+        System.out.println(result);
+
+        sc.close();
+    }
+}
+PROGRAM:!9:- Decomposition of three digit number
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();       // Read the three-digit number
+        n = Math.abs(n);            // Ignore negative sign if any
+
+        int hundreds = n / 100;     // Get hundreds digit
+        int tens = (n / 10) % 10;   // Get tens digit
+        int units = n % 10;         // Get units digit
+
+        System.out.println(hundreds);
+        System.out.println(tens);
+        System.out.println(units);
+
+        sc.close();
+    }
+}
+program:20:Official House
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int[][][] building = new int[4][3][10];
+
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            int b = sc.nextInt();
+            int f = sc.nextInt();
+            int r = sc.nextInt();
+            int v = sc.nextInt();
+
+            building[b - 1][f - 1][r - 1] += v;
+        }
+
+        for (int b = 0; b < 4; b++) {
+            for (int f = 0; f < 3; f++) {
+                for (int r = 0; r < 10; r++) {
+                    System.out.print(" " + building[b][f][r]);
+                }
+                System.out.println();
+            }
+            if (b != 3) {
+                System.out.println("####################");
+            }
+        }
+    }
+}
+program:21: Water Consumption
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();  // Read number of test cases
+
+        for (int i = 0; i < T; i++) {
+            int X = sc.nextInt();  // Read water drank today
+
+            if (X >= 2000) {
+                System.out.println("YES");  // Chef followed doctor's advice
+            } else {
+                System.out.println("NO");   // Chef did not drink enough
+            }
+        }
+
+        sc.close();
+    }
+}
+program:22:I Can Use Both Hands!
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();
+        for (int t = 0; t < T; t++) {
+            int L = sc.nextInt();
+            int R = sc.nextInt();
+            int M = sc.nextInt();
+
+            int pagesStarted = (M + L - 1) / L; // ceil division for pages
+            int codeCompleted = M / R;          // floor division for code
+
+            System.out.println(pagesStarted + codeCompleted);
+        }
+
+        sc.close();
+    }
+}
+program:23:D - Chef and Stocks
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); // number of test cases
+
+        for (int t = 0; t < T; t++) {
+            int N = sc.nextInt(); // number of days
+            int[] A = new int[N];
+
+            int sum = 0;       // total profit
+            int min = 101;     // initialize with large number (max Ai = 100)
+
+            // read profits and calculate sum and minimum
+            for (int i = 0; i < N; i++) {
+                A[i] = sc.nextInt();
+                sum += A[i];
+
+                if (A[i] < min) {
+                    min = A[i]; // track minimum profit
+                }
+            }
+
+            int maxProfit = sum - min; // skip the day with minimum profit
+            System.out.println(maxProfit);
+        }
+
+        sc.close();
+    }
+}
+program:24:reverse array
+import java.util.Scanner;
+
+public class Main {
+
+    // Recursive function
+    static void reversePrint(long[] arr, int i) {
+        if (i == arr.length) {
+            return;   // base condition
+        }
+
+        reversePrint(arr, i + 1);   // recursive call
+        System.out.print(arr[i] + " ");
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int N = sc.nextInt();       // size of array
+        long[] arr = new long[N];   // array
+
+        // read array elements
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextLong();
+        }
+
+        // print array in reverse using recursion
+        reversePrint(arr, 0);
+
+        sc.close();
+    }
+}
+program:25:-FIND DUPLICATE ELEMENT IN ARRAY
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int N = sc.nextInt();
+        int[] arr = new int[N];
+
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < N; i++) {
+            for (int j = i + 1; j < N; j++) {
+                if (arr[i] == arr[j]) {
+                    System.out.println(arr[i]);
+                    return;
+                }
+            }
+        }
+    }
+}
+
+
+
+Program:26:Multiply the Array
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();   
+        while (T-- > 0) {
+            int M = sc.nextInt();  
+            long product = 1;    
+            for (int i = 0; i < M; i++) {
+                int num = sc.nextInt();
+                product = product * num;
+            }
+
+            System.out.println(product);
+        }
+    }
+}
+program:27:Counting Pretty Numbers
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            int Lt = sc.nextInt();
+            int Rt = sc.nextInt();
+            int count = 0;
+            for (int i = Lt; i <= Rt; i++) {
+                int lastDigit = i % 10;
+                if (lastDigit == 2 || lastDigit == 3 || lastDigit == 9) {
+                    count++;
+                }
+            }
+
+            System.out.println(count);
+            T--;
+        }
+    }
+}
+program:28:Solve The Case-V
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        for (int t = 0; t < T; t++) {  
+            int n= sc.nextInt();  
+            int[] arr = new int[n];
+            for(int i = 0; i < n; i++) {
+                arr[i] = sc.nextInt();
+            }
+            if (n > 0) {
+                System.out.print(arr[0]);
+                for (int i = 1; i < n; i++) {
+                    if (arr[i] != arr[i - 1]) {
+                        System.out.print(" " + arr[i]);
+                    }
+                }
+            }
+            
+            System.out.println();
+        }
+    }
+}
+program:29:Y - Birthday of Anabelle
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();   
+
+        while (T-- > 0) {
+
+            int N = sc.nextInt();
+            int[] arr = new int[N];
+
+            for (int i = 0; i < N; i++) {
+                arr[i] = sc.nextInt();
+            }
+
+            int target = 20 * 100;   
+            boolean found = false;
+            for (int i = 0; i < N; i++) {
+                for (int j = i + 1; j < N; j++) {
+                    if (arr[i] + arr[j] == target) {
+                        found = true;
+                        break;
+                    }
+                }
+                if (found) break;
+            }
+
+            if (found)
+                System.out.println("Accepted");
+            else
+                System.out.println("Rejected");
+        }
+
+       
+    }
+}
+program:30:O-FIND DUPLICATE ELEMENT IN ARRAY
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int N = sc.nextInt();
+        int[] arr = new int[N];
+
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < N; i++) {
+            for (int j = i + 1; j < N; j++) {
+                if (arr[i] == arr[j]) {
+                    System.out.println(arr[i]);
+                    return;
+                }
+            }
+        }
+    }
+}
+program:31:B - Non-Negative Product====loops
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T-- > 0) {
+             int N = sc.nextInt();
+            int negativeCount = 0;
+            boolean hasZero = false;
+            for (int i = 0; i < N; i++) {
+                int x = sc.nextInt();
+                 if (x < 0)
+                    negativeCount++;
+
+                if (x == 0)
+                    hasZero = true;
+            }
+
+            if (hasZero || negativeCount % 2 == 0)
+                System.out.println(0);
+            else
+                System.out.println(1);
+        }
+    }
+}
+program:32:F - The Old Saint And Three Questions===loops
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T>0) {
+            int X=sc.nextInt()+sc.nextInt()+sc.nextInt();
+            int Y=sc.nextInt()+sc.nextInt()+sc.nextInt();
+            if (X==Y)
+                System.out.println("Pass");
+            else
+                System.out.println("Fail");
+           T--;
+          }
+    }
+}
+
+
+
+1. OBJECT 
+
+1. What is an object?
+
+An object is an instance of a class.
+It is a real-world entity that has state (data) and behavior (methods).
+
+2. What does an object represent?
+
+It represents real-world things like car, student, bank account, etc.
+Each object has its own values.
+
+3. How do you create an object in Java?
+
+Using the new keyword.
+Example:
+Student s = new Student();
+
+4. What does an object contain?
+
+An object contains:
+
+Variables (state/data)
+
+Methods (behavior/functions)
+
+5. Can we create multiple objects from one class?
+
+Yes.
+Each object will have separate data but same structure.
+
+6. Where is memory allocated for an object?
+
+Memory is allocated in heap memory when we use the new keyword.
+
+7. What is object reference?
+
+It is a variable that stores the address of an object in memory.
+Without reference, we cannot access the object.
+
+
+2. CLASS 
+
+
+1. What is a class?
+
+A class is a blueprint or template used to create objects.
+It defines data and methods.
+
+2. Why is class important?
+
+Because it groups related data and functions together.
+It helps in organizing code properly.
+
+3. What are the components of a class?
+
+Variables (fields)
+
+Methods
+
+Constructors
+
+Blocks (optional)
+
+4. Does a class occupy memory?
+
+No.
+Memory is allocated only when an object of that class is created.
+
+5. Can a class have multiple methods?
+
+Yes.
+A class can have many methods depending on requirement.
+
+6. Can we create a class without methods?
+
+Yes.
+But it may not be useful if it does nothing.
+
+7. What is a constructor?
+
+A constructor is a special method used to initialize object values.
+It has the same name as the class and no return type.
+
+
+3. INHERITANCE 
+
+
+1. What is inheritance?
+
+Inheritance is a mechanism where one class acquires properties and methods of another class.
+It promotes code reuse.
+
+2. Which keyword is used for inheritance in Java?
+
+extends
+
+Example:
+class Dog extends Animal
+
+3. What is a parent class?
+
+The class whose properties and methods are inherited.
+Also called superclass.
+
+4. What is a child class?
+
+The class that inherits from another class.
+Also called subclass.
+
+5. Why do we use inheritance?
+
+Code reuse
+
+Reduce duplication
+
+Easy maintenance
+
+Improves performance
+
+6. Does Java support multiple inheritance with classes?
+
+No.
+But it supports multiple inheritance using interfaces.
+
+7. What is multilevel inheritance?
+
+When a class inherits from another class, and that class inherits from another.
+Example: A → B → C
+
+
+4. ABSTRACTION 
+
+
+1. What is abstraction?
+
+Abstraction means hiding internal implementation and showing only important details to the user.
+
+2. Why do we use abstraction?
+
+To reduce complexity
+
+To increase security
+
+To focus only on required functionality
+
+3. How is abstraction achieved in Java?
+
+Abstract class
+
+Interface
+
+4. Can we create object of abstract class?
+
+No.
+Because abstract class may contain incomplete methods.
+
+5. What is an abstract method?
+
+A method without body.
+It must be implemented in child class.
+
+6. Give real-life example of abstraction.
+
+ATM machine – we use it without knowing internal working.
+
+7. What keyword is used for abstract class?
+
+abstract
+
+
+5. ENCAPSULATION
+
+
+1. What is encapsulation?
+
+Encapsulation is wrapping data and methods into a single unit (class) and restricting direct access to data.
+
+2. Why is encapsulation important?
+
+Protects data
+
+Improves security
+
+Makes code maintainable
+
+3. How is encapsulation achieved?
+
+By making variables private and providing public getter and setter methods.
+
+4. What is data hiding?
+
+Data hiding means preventing direct access to variables from outside the class.
+
+5. Which access modifier is used in encapsulation?
+
+private for variables.
+
+6. What are getter methods?
+
+Methods used to return the value of private variables.
+
+Example:
+getName()
+
+7. What are setter methods?
+
+Methods used to update private variable values.
+
+Example:
+setName(String name)
+
+
+program:Q30. Print the following number triangle pattern:
+
+            1
+         2 1 2
+      3 2 1 2 3
+   4 3 2 1 2 3 4
+5 4 3 2 1 2 3 4 5
+
+public class NumberTriangle {
+    public static void main(String[] args) {
+
+        int n = 5;
+
+        for (int i = 1; i <= n; i++) {
+
+            // Print spaces
+            for (int space = 1; space <= n - i; space++) {
+                System.out.print("  ");
+            }
+
+            // Print decreasing numbers
+            for (int j = i; j >= 1; j--) {
+                System.out.print(j + " ");
+            }
+
+            // Print increasing numbers
+            for (int j = 2; j <= i; j++) {
+                System.out.print(j + " ");
+            }
+
+            System.out.println();
+        }
+    }
+}
+
+
+Q25. Write a Java program to find the second largest element in an array.
+
+Input: [5, 1, 4, 2, 8]
+
+Output: 5
+
+public class Main {
+    public static void main(String[] args) {
+        int[] arr = {5, 1, 4, 2, 8};
+        int largest = arr[0];
+        int second = arr[0];
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] > largest) {
+                second = largest;
+                largest = arr[i];
+            }}
+        System.out.println(second);
+    }
+}
+
+Q26. Write a Java program to reverse an array in-place.
+
+Input: [1, 2, 3, 4]
+
+Output: [4, 3, 2, 1]
+
+public class Main {
+    public static void main(String[] args) {
+        int[] arr = {1, 2, 3, 4};
+        for (int i = arr.length - 1; i >= 0; i--) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+Q27. Write a program to transpose a matrix.
+
+Input:
+
+1 2
+
+3 4
+
+Output:
+
+1 3
+
+2 4
+
+public class Main {
+    public static void main(String[] args) {
+        int[][] a = {
+            {1, 2},
+            {3, 4}
+        };
+        for (int i = 0; i < 2; i++) {
+            for (int j = 0; j < 2; j++) {
+                System.out.print(a[j][i] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Q28. Write a program to check if a square matrix is symmetric.
+
+Input:
+
+1 2 3
+
+2 4 5
+
+3 5 6
+
+Output: Symmetric
+
+public class Main {
+    public static void main(String[] args) {
+        int[][] a = {
+            {1, 2, 3},
+            {2, 4, 5},
+            {3, 5, 6}
+        };
+        if  flag = true;
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                if (a[i][j] != a[j][i]) {
+                    flag = false;
+                }
+            }
+        }
+        else if (flag)
+            System.out.println("Symmetric");
+        else
+            System.out.println("Not Symmetric");
+    }
+}
+Q29. Write a Java program to check if a number is positive, negative, or zero using if-else.
+
+public class CheckNumber {
+    public static void main(String[] args) {
+        int num = 5;  
+        if (num > 0) {
+            System.out.println("Positive");
+        } 
+        else if (num < 0) {
+            System.out.println("Negative");
+        } 
+        else {
+            System.out.println("Zero");
+        }
+    }
+}
+
+
+Q30. Print the following number triangle pattern:
+
+            1
+         2 1 2
+      3 2 1 2 3
+   4 3 2 1 2 3 4
+5 4 3 2 1 2 3 4 5
+
+public class NumberTriangle {
+    public static void main(String[] args) {
+        int n = 5;
+        for (int i = 1; i <= n; i++) {
+            for (int s = 1; s <= n - i; s++) {
+                System.out.print("  ");
+            }
+            for (int j = i; j >= 1; j--) {
+                System.out.print(j + " ");
+            }
+            for (int j = 2; j <= i; j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
